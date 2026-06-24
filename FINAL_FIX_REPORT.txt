@@ -1,0 +1,33 @@
+FINAL FIX REPORT
+
+Fixed items:
+1. Restored password encryption in GUI login.
+   - ModernGUIClient now sends PasswordEncryptor.encrypt(password).
+   - Server decrypts encrypted password before checking admin/admin123.
+   - Server still accepts plaintext admin123 for old tests/backward compatibility.
+
+2. Fixed TIME parsing and display flow.
+   - QUERY TIME Fri 16:00 keeps the full value, not only Fri.
+   - UPDATE COMP3003 TIME=Fri 16:00 keeps the full value.
+   - Student query results now update the JTable with real server response.
+   - Removed fake sample-table display from search flow.
+
+3. Verified port remains 8082.
+
+Verification commands used:
+javac -cp lib/flatlaf-3.7.1.jar -d build/classes $(find src/main/java -name '*.java') PartBTestDriver.java PartCTestDriver.java
+java -cp build/classes:lib/flatlaf-3.7.1.jar PartBTestDriver
+java -cp build/classes:lib/flatlaf-3.7.1.jar PartCTestDriver
+java -cp build/classes:lib/flatlaf-3.7.1.jar service.ConflictDetectorTest
+
+Status:
+Compile: PASS
+PartBTestDriver: PASS
+PartCTestDriver: PASS
+ConflictDetectorTest: PASS
+Encrypted login direct test: PASS
+
+Recommended startup:
+1. Run server.MultiThreadedServer
+2. Run client.ModernGUIClient
+3. Login with admin / admin123

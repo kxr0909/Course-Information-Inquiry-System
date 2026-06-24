@@ -1,0 +1,313 @@
+[2026-05-15 00:10:59] [INFO] [IP:SERVER] Server started on port 8888
+[2026-05-15 00:14:55] [ERROR] [IP:SERVER] Server crashed: Address already in use: bind
+[2026-05-15 00:31:54] [INFO] [IP:SERVER] Server started on port 8082
+[2026-05-15 02:27:25] [INFO] [IP:SERVER] Server started on port 8082
+[2026-05-15 02:42:40] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-15 02:43:22] [INFO] [IP:127.0.0.1] Got request: LOGIN admin admin123
+[2026-05-15 02:43:22] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-15 02:43:22] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-15 02:43:24] [INFO] [IP:127.0.0.1] Got request: QUERY CODE COMP3003
+[2026-05-15 02:43:24] [INFO] [IP:127.0.0.1] Query executed: CODE COMP3003
+[2026-05-15 02:43:24] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101
+[2026-05-15 03:33:28] [INFO] [IP:SERVER] Server started on port 8082
+[2026-05-15 03:33:37] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-15 03:33:49] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-15 03:33:49] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-15 03:33:49] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-15 03:33:56] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-15 03:33:56] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-15 03:33:56] [INFO] [IP:127.0.0.1] Sent response: ERROR: No matching course found
+[2026-05-15 03:34:04] [INFO] [IP:127.0.0.1] Got request: QUERY CODE COMP3003
+[2026-05-15 03:34:04] [INFO] [IP:127.0.0.1] Query executed: CODE COMP3003
+[2026-05-15 03:34:04] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101
+[2026-05-15 03:35:29] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-15 03:35:29] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-15 03:39:29] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-15 03:39:57] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-15 03:39:57] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-15 03:39:57] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-15 03:39:59] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-15 03:39:59] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-15 03:39:59] [INFO] [IP:127.0.0.1] Sent response: ERROR: No matching course found
+[2026-05-15 03:40:23] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-15 03:40:23] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-15 03:40:32] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-15 03:40:44] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-15 03:40:44] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-15 03:40:44] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-15 03:40:45] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-15 03:40:45] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-15 03:40:45] [INFO] [IP:127.0.0.1] Sent response: ERROR: No matching course found
+[2026-05-15 03:40:51] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-15 03:40:51] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-15 03:45:57] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-15 03:46:26] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-15 03:46:26] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-15 03:46:26] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-15 03:46:27] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-15 03:46:27] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-15 03:46:27] [INFO] [IP:127.0.0.1] Sent response: ERROR: No matching course found
+[2026-05-15 03:51:00] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-15 03:51:00] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-15 03:51:03] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-15 03:51:11] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-15 03:51:11] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-15 03:51:11] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-15 03:51:12] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-15 03:51:12] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-15 03:51:12] [INFO] [IP:127.0.0.1] Sent response: ERROR: No matching course found
+[2026-05-15 03:51:18] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-15 03:51:18] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-15 03:53:21] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-15 03:53:31] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-15 03:53:31] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-15 03:53:31] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-15 03:53:32] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-15 03:53:32] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-15 03:53:32] [INFO] [IP:127.0.0.1] Sent response: ERROR: No matching course found
+[2026-05-15 03:53:34] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-15 03:53:34] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-15 04:00:43] [INFO] [IP:SERVER] Server started on port 8082
+[2026-05-15 04:00:54] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-15 04:01:02] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-15 04:01:02] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-15 04:01:02] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-15 04:01:03] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-15 04:01:03] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-15 04:01:03] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-15 04:01:21] [INFO] [IP:127.0.0.1] Got request: QUERY CLASSROOM R101
+[2026-05-15 04:01:21] [INFO] [IP:127.0.0.1] Query executed: CLASSROOM R101
+[2026-05-15 04:01:21] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101
+[2026-05-15 04:01:36] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-15 04:01:36] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-15 04:01:36] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-15 04:02:19] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-15 04:02:19] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-15 04:02:19] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-15 04:02:26] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-15 04:02:26] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-15 04:08:12] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-15 04:08:23] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-15 04:08:23] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-15 04:08:23] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-15 04:08:25] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-15 04:08:25] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-15 04:08:25] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-15 04:08:35] [INFO] [IP:127.0.0.1] Got request: ADD code=123 title=123 instructor=123 time=23 classroom=123
+[2026-05-15 04:08:35] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-15 04:08:37] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-15 04:08:37] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-15 04:08:37] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202 || Code=123; Title=123; Instructor=123; Semester=null; Time=23; Classroom=123
+[2026-05-15 04:08:48] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-15 04:08:48] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-15 04:08:48] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202 || Code=123; Title=123; Instructor=123; Semester=null; Time=23; Classroom=123
+[2026-05-15 04:08:51] [INFO] [IP:127.0.0.1] Got request: DELETE 123
+[2026-05-15 04:08:51] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-15 04:08:53] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-15 04:08:53] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-15 04:08:53] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-15 04:11:34] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-15 04:11:36] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-15 04:11:36] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-15 04:11:53] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-15 04:11:53] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-15 04:11:53] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-15 04:11:59] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-15 04:11:59] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-15 04:11:59] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-18 00:41:45] [INFO] [IP:SERVER] Server started on port 8082
+[2026-05-18 00:41:55] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 00:46:24] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-18 00:46:24] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-18 20:51:07] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 20:55:09] [ERROR] [IP:SERVER] Server crashed: Address already in use: bind
+[2026-05-18 20:55:19] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 20:55:45] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-18 20:55:45] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-18 20:55:45] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-18 20:57:31] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-18 20:57:31] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-18 20:57:31] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-18 20:57:40] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 20:57:40] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 20:57:40] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-18 20:57:57] [INFO] [IP:127.0.0.1] Got request: QUERY CODE R101
+[2026-05-18 20:57:57] [INFO] [IP:127.0.0.1] Query executed: CODE R101
+[2026-05-18 20:57:57] [INFO] [IP:127.0.0.1] Sent response: ERROR: No matching course found
+[2026-05-18 20:58:02] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 20:58:02] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 20:58:02] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-18 20:58:17] [INFO] [IP:127.0.0.1] Got request: QUERY CODE COMP3003
+[2026-05-18 20:58:17] [INFO] [IP:127.0.0.1] Query executed: CODE COMP3003
+[2026-05-18 20:58:17] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101
+[2026-05-18 21:14:29] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 21:15:52] [ERROR] [IP:SERVER] Server crashed: Address already in use: bind
+[2026-05-18 21:16:46] [ERROR] [IP:SERVER] Server crashed: Address already in use: bind
+[2026-05-18 21:16:57] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 21:17:19] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-18 21:17:19] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-18 21:17:58] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 21:18:06] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-18 21:18:06] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-18 21:18:38] [ERROR] [IP:SERVER] Server crashed: Address already in use: bind
+[2026-05-18 21:18:40] [ERROR] [IP:SERVER] Server crashed: Address already in use: bind
+[2026-05-18 21:19:10] [INFO] [IP:127.0.0.1] Got request: QUERY CLASSROOM R101
+[2026-05-18 21:19:10] [INFO] [IP:127.0.0.1] Query executed: CLASSROOM R101
+[2026-05-18 21:19:10] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101
+[2026-05-18 21:19:17] [INFO] [IP:127.0.0.1] Got request: QUERY CODE COMP3003
+[2026-05-18 21:19:17] [INFO] [IP:127.0.0.1] Query executed: CODE COMP3003
+[2026-05-18 21:19:17] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101
+[2026-05-18 21:19:37] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-18 21:19:37] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-18 21:19:37] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-18 21:19:55] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 21:19:55] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 21:19:55] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-18 21:20:12] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 21:20:12] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 21:20:12] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-18 21:20:16] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 21:20:16] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 21:20:16] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-18 21:21:03] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-18 21:21:03] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-18 21:23:05] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 21:23:42] [ERROR] [IP:SERVER] Server crashed: Address already in use: bind
+[2026-05-18 21:25:18] [INFO] [IP:127.0.0.1] Got request: QUERY CLASSROOM R101
+[2026-05-18 21:25:18] [INFO] [IP:127.0.0.1] Query executed: CLASSROOM R101
+[2026-05-18 21:25:18] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101
+[2026-05-18 21:25:29] [INFO] [IP:127.0.0.1] Got request: QUERY CODE COMP3003
+[2026-05-18 21:25:29] [INFO] [IP:127.0.0.1] Query executed: CODE COMP3003
+[2026-05-18 21:25:29] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101
+[2026-05-18 21:25:44] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-18 21:25:44] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-18 21:25:44] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-18 21:26:01] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 21:26:01] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 21:26:01] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-18 21:26:09] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 21:26:09] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 21:26:09] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-18 21:26:33] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-18 21:26:33] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-18 21:27:20] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 21:27:28] [INFO] [IP:127.0.0.1] Got request: QUERY TITLE ddsda
+[2026-05-18 21:27:28] [INFO] [IP:127.0.0.1] Query executed: TITLE ddsda
+[2026-05-18 21:27:28] [INFO] [IP:127.0.0.1] Sent response: ERROR: No matching course found
+[2026-05-18 21:29:28] [ERROR] [IP:SERVER] Server crashed: Address already in use: bind
+[2026-05-18 21:29:48] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 21:30:08] [INFO] [IP:127.0.0.1] Got request: QUERY CLASSROOM R101
+[2026-05-18 21:30:08] [INFO] [IP:127.0.0.1] Query executed: CLASSROOM R101
+[2026-05-18 21:30:08] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101
+[2026-05-18 21:30:14] [INFO] [IP:127.0.0.1] Got request: QUERY CODE COMP3003
+[2026-05-18 21:30:14] [INFO] [IP:127.0.0.1] Query executed: CODE COMP3003
+[2026-05-18 21:30:14] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101
+[2026-05-18 21:30:32] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-18 21:30:32] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-18 21:30:32] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-18 21:30:49] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 21:30:49] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 21:30:49] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-18 21:30:58] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 21:30:59] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 21:30:59] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-18 21:31:22] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-18 21:31:22] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-18 21:31:36] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 21:32:00] [INFO] [IP:127.0.0.1] Got request: QUERY TITLE sfjsdalkfj
+[2026-05-18 21:32:00] [INFO] [IP:127.0.0.1] Query executed: TITLE sfjsdalkfj
+[2026-05-18 21:32:00] [INFO] [IP:127.0.0.1] Sent response: ERROR: No matching course found
+[2026-05-18 21:33:20] [ERROR] [IP:SERVER] Server crashed: Address already in use: bind
+[2026-05-18 21:33:38] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 21:33:53] [INFO] [IP:127.0.0.1] Got request: QUERY CLASSROOM R101
+[2026-05-18 21:33:53] [INFO] [IP:127.0.0.1] Query executed: CLASSROOM R101
+[2026-05-18 21:33:53] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101
+[2026-05-18 21:33:57] [INFO] [IP:127.0.0.1] Got request: QUERY CODE COMP3003
+[2026-05-18 21:33:57] [INFO] [IP:127.0.0.1] Query executed: CODE COMP3003
+[2026-05-18 21:33:57] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101
+[2026-05-18 21:34:14] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-18 21:34:14] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-18 21:34:14] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-18 21:34:31] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 21:34:31] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 21:34:31] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-18 21:34:35] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 21:34:35] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 21:34:35] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-18 21:34:58] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-18 21:34:58] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-18 21:35:11] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 21:35:31] [INFO] [IP:127.0.0.1] Got request: QUERY CODE COMP3003
+[2026-05-18 21:35:31] [INFO] [IP:127.0.0.1] Query executed: CODE COMP3003
+[2026-05-18 21:35:31] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101
+[2026-05-18 21:38:57] [ERROR] [IP:SERVER] Server crashed: Address already in use: bind
+[2026-05-18 21:39:18] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 21:39:35] [INFO] [IP:127.0.0.1] Got request: QUERY CLASSROOM R101
+[2026-05-18 21:39:35] [INFO] [IP:127.0.0.1] Query executed: CLASSROOM R101
+[2026-05-18 21:39:35] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101
+[2026-05-18 21:39:42] [INFO] [IP:127.0.0.1] Got request: QUERY CODE COMP3003
+[2026-05-18 21:39:42] [INFO] [IP:127.0.0.1] Query executed: CODE COMP3003
+[2026-05-18 21:39:42] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101
+[2026-05-18 21:39:58] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-18 21:39:58] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-18 21:39:58] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-18 21:40:13] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 21:40:13] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 21:40:13] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-18 21:40:20] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 21:40:20] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 21:40:20] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202
+[2026-05-18 21:40:53] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-18 21:40:53] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-18 21:41:34] [ERROR] [IP:SERVER] Server crashed: Address already in use: bind
+[2026-05-18 21:41:45] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 21:42:06] [INFO] [IP:127.0.0.1] Got request: QUERY CODE COMP3003
+[2026-05-18 21:42:06] [INFO] [IP:127.0.0.1] Query executed: CODE COMP3003
+[2026-05-18 21:42:06] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101
+[2026-05-18 21:42:09] [INFO] [IP:127.0.0.1] Got request: QUERY CLASSROOM R101
+[2026-05-18 21:42:09] [INFO] [IP:127.0.0.1] Query executed: CLASSROOM R101
+[2026-05-18 21:42:09] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101
+[2026-05-18 21:42:28] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-18 21:42:28] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-18 21:42:28] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-18 21:42:40] [INFO] [IP:127.0.0.1] Got request: ADD code=asdsad title=ada instructor=13 semester=1321 time=123 classroom=dsa
+[2026-05-18 21:42:40] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-18 21:42:50] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 21:42:50] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 21:42:50] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202 || Code=asdsad; Title=ada; Instructor=13; Semester=1321; Time=123; Classroom=dsa
+[2026-05-18 21:42:54] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 21:42:54] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 21:42:54] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202 || Code=asdsad; Title=ada; Instructor=13; Semester=1321; Time=123; Classroom=dsa
+[2026-05-18 21:43:10] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-18 21:43:10] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-18 21:43:31] [ERROR] [IP:SERVER] Server crashed: Address already in use: bind
+[2026-05-18 21:43:47] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 21:44:03] [INFO] [IP:127.0.0.1] Got request: QUERY CLASSROOM R101
+[2026-05-18 21:44:03] [INFO] [IP:127.0.0.1] Query executed: CLASSROOM R101
+[2026-05-18 21:44:03] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101
+[2026-05-18 21:44:09] [INFO] [IP:127.0.0.1] Got request: QUERY CODE COMP3003
+[2026-05-18 21:44:09] [INFO] [IP:127.0.0.1] Query executed: CODE COMP3003
+[2026-05-18 21:44:09] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101
+[2026-05-18 21:44:24] [INFO] [IP:127.0.0.1] Got request: LOGIN admin 3431383c3b646766
+[2026-05-18 21:44:24] [INFO] [IP:127.0.0.1] Login successful for user: admin
+[2026-05-18 21:44:24] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-18 21:44:36] [INFO] [IP:127.0.0.1] Got request: ADD code=asdas title=123 instructor=21ew semester=sadas time=1231 classroom=aa
+[2026-05-18 21:44:36] [INFO] [IP:127.0.0.1] Sent response: SUCCESS
+[2026-05-18 21:44:43] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 21:44:43] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 21:44:43] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202 || Code=asdsad; Title=ada; Instructor=13; Semester=1321; Time=123; Classroom=dsa || Code=asdas; Title=123; Instructor=21ew; Semester=sadas; Time=1231; Classroom=aa
+[2026-05-18 21:44:52] [INFO] [IP:127.0.0.1] Got request: QUERY ALL
+[2026-05-18 21:44:52] [INFO] [IP:127.0.0.1] Query executed: ALL
+[2026-05-18 21:44:52] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101 || Code=COMP3004; Title=Operating Systems; Instructor=Lee; Semester=2025S; Time=Tue 14:00; Classroom=R202 || Code=COMP3005; Title=Software Engineering; Instructor=Chen; Semester=2025F; Time=Wed 09:00; Classroom=R303 || Code=COMP3006; Title=Database Systems; Instructor=Wang; Semester=2025S; Time=Thu 10:00; Classroom=R101 || Code=COMP3007; Title=Algorithms; Instructor=Kim; Semester=2025F; Time=Fri 14:00; Classroom=R202 || Code=asdsad; Title=ada; Instructor=13; Semester=1321; Time=123; Classroom=dsa || Code=asdas; Title=123; Instructor=21ew; Semester=sadas; Time=1231; Classroom=aa
+[2026-05-18 21:45:14] [WARN] [IP:127.0.0.1] Connection lost: Connection reset
+[2026-05-18 21:45:14] [INFO] [IP:127.0.0.1] Client disconnected
+[2026-05-18 21:45:31] [INFO] [IP:SERVER] New client connected: 127.0.0.1
+[2026-05-18 21:46:27] [INFO] [IP:127.0.0.1] Got request: QUERY CODE COMP3003
+[2026-05-18 21:46:27] [INFO] [IP:127.0.0.1] Query executed: CODE COMP3003
+[2026-05-18 21:46:27] [INFO] [IP:127.0.0.1] Sent response: Code=COMP3003; Title=Data Networks; Instructor=Smith; Semester=2025S; Time=Mon 10:00; Classroom=R101
+[2026-05-18 21:46:33] [INFO] [IP:127.0.0.1] Got request: QUERY CODE SDSAF
+[2026-05-18 21:46:33] [INFO] [IP:127.0.0.1] Query executed: CODE SDSAF
+[2026-05-18 21:46:33] [INFO] [IP:127.0.0.1] Sent response: ERROR: No matching course found
+[2026-05-19 10:14:42] [INFO] [IP:SERVER] Server started on port 8082
+[2026-05-19 10:14:43] [ERROR] [IP:SERVER] Server crashed: Address already in use: bind
+[2026-05-26 12:16:29] [INFO] [IP:SERVER] Server started on port 8082

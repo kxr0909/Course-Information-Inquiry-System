@@ -1,0 +1,12 @@
+1. Open project in IntelliJ IDEA
+2. Build Project
+3. Run server.MultiThreadedServer first
+4. Run client.ModernGUIClient second
+
+OR
+
+Double click:
+run-server.bat
+run-client.bat
+
+Default Port: 8082
